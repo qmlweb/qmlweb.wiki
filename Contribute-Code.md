@@ -15,8 +15,8 @@ How to rebase: https://help.github.com/articles/using-git-rebase/
    squash related commits and add `PR-URL` and (sometimes) `Fixes` to the remaining commits. `PR-URL` and `Fixes` should be full links to relevant GitHub PR and Issues accordingly.
 5. Create pull request
 6. Update code according to review
-7. Add `Reviewed-By: <reviewer-name>` fields to the commits 
-8. Push new code and add code: 
+7. Add `Reviewed-By: <reviewer-name>` fields to the commits using `git rebase -i HEAD~2`
+8. Push new code: 
    
    `git push -f origin <mybranch>`
 9. Land the commit on master:
